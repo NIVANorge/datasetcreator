@@ -1,11 +1,12 @@
-[tool.poetry]
+[project]
 name = "dscreator"
 version = "0.1.0"
 description = ""
-authors = ["Kim Nes Leirvik <kim.leirvik@niva.no>"]
+dynamic = ["dependencies", "requires-python"]
+authors = [{ name = "Kim Nes Leirvik", email = "kim.leirvik@niva.no" }]
 
 [tool.poetry.dependencies]
-python = ">=3.10,<3.12"
+python = ">=3.11,<3.12"
 typer = "^0.6.1"
 psycopg2-binary = "^2.9.3"
 typing-extensions = "^4.3.0"
@@ -42,10 +43,10 @@ hvplot = "^0.8.2"
 geoviews = "^1.9.6"
 
 [build-system]
-requires = ["poetry-core>=1.0.0"]
+requires = ["poetry-core>=2.0.0"]
 build-backend = "poetry.core.masonry.api"
 
-[tool.poetry.scripts]
+[project.scripts]
 dscreator = 'dscreator.main:app'
 
 [tool.black]
