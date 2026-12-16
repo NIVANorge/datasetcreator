@@ -6,7 +6,7 @@ dynamic = ["dependencies", "requires-python"]
 authors = [{ name = "Kim Nes Leirvik", email = "kim.leirvik@niva.no" }]
 
 [tool.poetry.dependencies]
-python = ">=3.10,<3.12"
+python = ">=3.11,<3.12"
 typer = "^0.6.1"
 psycopg2-binary = "^2.9.3"
 typing-extensions = "^4.3.0"
